@@ -1,0 +1,14 @@
+# Bỏ qua thư mục Visual Studio
+.vs/
+*.user
+*.suo
+
+# Bỏ qua thư mục build
+bin/
+obj/
+
+# Bỏ qua file tạm
+*.log
+*.tmp
+*.cache
+
